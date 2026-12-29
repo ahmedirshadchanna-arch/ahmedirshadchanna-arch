@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed Irshad Channa 👋
 
-I build backend tools for education and desktop utilities.
+I build backend tools for education, desktop utilities and small web apps.
 
 ## Featured projects
 
@@ -23,6 +23,15 @@ A Windows desktop recorder for your microphone and the computer's sound, includi
 - Runs from the system tray and saves files to your Documents folder
 
 **Built with:** Electron · JavaScript · HTML · CSS
+
+## Web tools
+
+Twenty small tools in one repository, [web-tools](https://github.com/ahmedirshadchanna-arch/web-tools). [Try the live demos](https://ahmedirshadchanna-arch.github.io/web-tools/).
+
+- **Accessibility:** [AltText Buddy](https://ahmedirshadchanna-arch.github.io/web-tools/alttext-buddy/) · [ColorSafe](https://ahmedirshadchanna-arch.github.io/web-tools/colorsafe/) · [Dyslexia Reader](https://github.com/ahmedirshadchanna-arch/web-tools/tree/main/dyslexia-reader) · [Live Caption](https://ahmedirshadchanna-arch.github.io/web-tools/live-caption/) · [PlainWords](https://ahmedirshadchanna-arch.github.io/web-tools/plainwords/)
+- **Safety and privacy:** [EmergencyCard](https://ahmedirshadchanna-arch.github.io/web-tools/emergency-card/) · [key-guard](https://github.com/ahmedirshadchanna-arch/web-tools/tree/main/key-guard) · [LinkCheck](https://ahmedirshadchanna-arch.github.io/web-tools/link-check/) · [PassSense](https://ahmedirshadchanna-arch.github.io/web-tools/pass-sense/) · [PhotoClean](https://ahmedirshadchanna-arch.github.io/web-tools/photoclean/)
+- **Developer help:** [ErrorExplainer](https://ahmedirshadchanna-arch.github.io/web-tools/error-explainer/) · [First PR](https://ahmedirshadchanna-arch.github.io/web-tools/first-pr/) · [GitRescue](https://ahmedirshadchanna-arch.github.io/web-tools/gitrescue/)
+- **Everyday life:** [FoodBank Finder](https://ahmedirshadchanna-arch.github.io/web-tools/foodbank-finder/) · [FreshTrack](https://ahmedirshadchanna-arch.github.io/web-tools/fresh-track/) · [Help Board](https://ahmedirshadchanna-arch.github.io/web-tools/help-board/) · [NoteCards](https://ahmedirshadchanna-arch.github.io/web-tools/notecards/) · [PillTime](https://ahmedirshadchanna-arch.github.io/web-tools/pill-time/) · [PowerSaver](https://ahmedirshadchanna-arch.github.io/web-tools/power-saver/) · [PageCarbon](https://ahmedirshadchanna-arch.github.io/web-tools/page-carbon/)
 
 ## Tech I work with
 
