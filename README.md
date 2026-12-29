@@ -39,6 +39,17 @@ Twenty small tools in one repository, [web-tools](https://github.com/ahmedirshad
 - **Developer help:** [ErrorExplainer](https://ahmedirshadchanna-arch.github.io/web-tools/error-explainer/) · [First PR](https://ahmedirshadchanna-arch.github.io/web-tools/first-pr/) · [GitRescue](https://ahmedirshadchanna-arch.github.io/web-tools/gitrescue/)
 - **Everyday life:** [FoodBank Finder](https://ahmedirshadchanna-arch.github.io/web-tools/foodbank-finder/) · [FreshTrack](https://ahmedirshadchanna-arch.github.io/web-tools/fresh-track/) · [Help Board](https://ahmedirshadchanna-arch.github.io/web-tools/help-board/) · [NoteCards](https://ahmedirshadchanna-arch.github.io/web-tools/notecards/) · [PillTime](https://ahmedirshadchanna-arch.github.io/web-tools/pill-time/) · [PowerSaver](https://ahmedirshadchanna-arch.github.io/web-tools/power-saver/) · [PageCarbon](https://ahmedirshadchanna-arch.github.io/web-tools/page-carbon/)
 
+## More projects
+
+- [BillReader](https://github.com/ahmedirshadchanna-arch/billreader): A year of bills in one spreadsheet, without retyping them.
+- [DocFinder](https://github.com/ahmedirshadchanna-arch/docfinder): Find the document you remember but cannot name.
+- [EvidenceBinder](https://github.com/ahmedirshadchanna-arch/evidencebinder): Know which standards still have no evidence, before the reviewers arrive.
+- [FeedbackHelper](https://github.com/ahmedirshadchanna-arch/feedbackhelper): Assignment comments from your rubric and your ratings. You give the marks.
+- [FormFiller](https://github.com/ahmedirshadchanna-arch/formfiller): Stop retyping paper forms.
+- [LectureNotes](https://github.com/ahmedirshadchanna-arch/lecturenotes): Turn a lecture into study notes and flashcards, on your own computer.
+- [LessonReview](https://github.com/ahmedirshadchanna-arch/lessonreview): Check lesson plans against your own checklist, with the evidence beside each item.
+- [MailDraft](https://github.com/ahmedirshadchanna-arch/maildraft): Polite reply drafts from your bullet points. Never sends anything.
+
 ## Tech I work with
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
