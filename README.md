@@ -4,6 +4,12 @@ I build backend tools for education, desktop utilities and small web apps.
 
 ## Featured projects
 
+### School Office Portal
+
+A multi-school office portal with a super admin console, subscription billing and modules for running the school office. [Try the demo](https://ahmedirshadchanna-arch.github.io/school-office-portal-demo/) with sample data. The source code is private.
+
+**Built with:** Node.js · JavaScript · HTML · CSS
+
 ### [Exam Prep Pro — Backend](https://github.com/ahmedirshadchanna-arch/exam-prep-pro-backend)
 
 A curriculum engine that imports a subject's syllabus from Excel and serves it through a REST API. *Early stage.*
