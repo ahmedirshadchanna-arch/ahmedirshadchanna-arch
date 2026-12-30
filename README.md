@@ -59,6 +59,8 @@ Twenty small tools in one repository, [web-tools](https://github.com/ahmedirshad
 - [RedactIt](https://github.com/ahmedirshadchanna-arch/redactit): Take personal details out of text before you share it, without uploading it anywhere.
 - [StudyBuddy](https://github.com/ahmedirshadchanna-arch/studybuddy): Understand a textbook passage, one sentence at a time.
 - [SurveyInsight](https://github.com/ahmedirshadchanna-arch/surveyinsight): Turn a pile of student feedback comments into themes, without sending them anywhere.
+- [SyllabusAudit](https://github.com/ahmedirshadchanna-arch/syllabusaudit): Check a syllabus against your own requirements, with the evidence beside each answer.
+- [VoiceNotes](https://github.com/ahmedirshadchanna-arch/voicenotes): Turn recordings into text without sending your voice to anyone.
 
 ## Tech I work with
 
