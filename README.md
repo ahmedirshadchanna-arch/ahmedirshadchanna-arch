@@ -49,6 +49,16 @@ Twenty small tools in one repository, [web-tools](https://github.com/ahmedirshad
 - [LectureNotes](https://github.com/ahmedirshadchanna-arch/lecturenotes): Turn a lecture into study notes and flashcards, on your own computer.
 - [LessonReview](https://github.com/ahmedirshadchanna-arch/lessonreview): Check lesson plans against your own checklist, with the evidence beside each item.
 - [MailDraft](https://github.com/ahmedirshadchanna-arch/maildraft): Polite reply drafts from your bullet points. Never sends anything.
+- [MeetingMinutes](https://github.com/ahmedirshadchanna-arch/meetingminutes): Draft minutes where every item points back to what was actually said.
+- [OfflineTranslate](https://github.com/ahmedirshadchanna-arch/offlinetranslate): Translate documents and subtitles without uploading them.
+- [OutcomeMapper](https://github.com/ahmedirshadchanna-arch/outcomemapper): Find the learning outcomes your assessment misses.
+- [PaperCheck](https://github.com/ahmedirshadchanna-arch/papercheck): Check an exam paper's balance before students see it.
+- [PolicyChat](https://github.com/ahmedirshadchanna-arch/policychat): Ask your own policy documents, offline.
+- [QuizMaker](https://github.com/ahmedirshadchanna-arch/quizmaker): Draft quiz questions from a chapter, each with the sentence that supports it.
+- [ReadAloud](https://github.com/ahmedirshadchanna-arch/readaloud): Listen to your documents, without uploading them.
+- [RedactIt](https://github.com/ahmedirshadchanna-arch/redactit): Take personal details out of text before you share it, without uploading it anywhere.
+- [StudyBuddy](https://github.com/ahmedirshadchanna-arch/studybuddy): Understand a textbook passage, one sentence at a time.
+- [SurveyInsight](https://github.com/ahmedirshadchanna-arch/surveyinsight): Turn a pile of student feedback comments into themes, without sending them anywhere.
 
 ## Tech I work with
 
