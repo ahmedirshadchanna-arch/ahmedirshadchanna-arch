@@ -30,6 +30,12 @@ A Windows desktop recorder for your microphone and the computer's sound, includi
 
 **Built with:** Electron · JavaScript · HTML · CSS
 
+### Windows apps
+
+- [PageSmith](https://github.com/ahmedirshadchanna-arch/pagesmith-pdf): A free PDF reader and editor for Windows that works offline.
+- [Strata](https://github.com/ahmedirshadchanna-arch/strata): An archive manager with its own open archive format, built in Rust.
+- [Tributary](https://github.com/ahmedirshadchanna-arch/tributary): A download manager that splits files into pieces and resumes where it stopped.
+
 ## Web tools
 
 Twenty small tools in one repository, [web-tools](https://github.com/ahmedirshadchanna-arch/web-tools). [Try the live demos](https://ahmedirshadchanna-arch.github.io/web-tools/).
