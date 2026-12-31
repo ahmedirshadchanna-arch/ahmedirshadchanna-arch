@@ -1,44 +1,36 @@
 # Hi, I'm Ahmed Irshad Channa 👋
 
-I build backend tools for education, desktop utilities and small web apps.
+I build tools for education, Windows desktop apps and small web apps.
 
-## Featured projects
+**[🌐 Visit my portfolio](https://ahmedirshadchanna-arch.github.io/)** · [Live web tools](https://ahmedirshadchanna-arch.github.io/web-tools/) · [All repositories](https://github.com/ahmedirshadchanna-arch?tab=repositories)
 
-### School Office Portal
+## Windows apps
 
-A multi-school office portal with a super admin console, subscription billing and modules for running the school office. [Try the demo](https://ahmedirshadchanna-arch.github.io/school-office-portal-demo/) with sample data. The source code is private.
+| App | What it does | Built with | Get it |
+|---|---|---|---|
+| **PageSmith** | Free PDF reader and editor for Windows that works offline. | Python, Qt | [Download](https://github.com/ahmedirshadchanna-arch/pagesmith-pdf/releases/latest) · [Source](https://github.com/ahmedirshadchanna-arch/pagesmith-pdf) |
+| **Strata** | Archive manager with its own open archive format. | Rust, Tauri | [Download](https://github.com/ahmedirshadchanna-arch/strata/releases/latest) · [Source](https://github.com/ahmedirshadchanna-arch/strata) |
+| **Tributary** | Download manager that splits files into pieces and resumes where it stopped. | Rust, Tauri | [Download](https://github.com/ahmedirshadchanna-arch/tributary/releases/latest) · [Source](https://github.com/ahmedirshadchanna-arch/tributary) |
+| **SoundDesk** | Records your microphone and computer sound, on demand or on a schedule. | Electron | [Source](https://github.com/ahmedirshadchanna-arch/SoundDesk) |
 
-**Built with:** Node.js · JavaScript · HTML · CSS
+## Education
 
-### [Exam Prep Pro — Backend](https://github.com/ahmedirshadchanna-arch/exam-prep-pro-backend)
+- **School Office Portal:** office management for multiple schools. [Try the demo](https://ahmedirshadchanna-arch.github.io/school-office-portal-demo/) with sample data. The source code is private.
+- **[Exam Prep Pro (backend)](https://github.com/ahmedirshadchanna-arch/exam-prep-pro-backend):** imports a syllabus from Excel and serves it through a REST API. *Early stage.*
 
-A curriculum engine that imports a subject's syllabus from Excel and serves it through a REST API. *Early stage.*
+## Contribute
 
-- Imports Excel files into a hierarchy: subject → strand → competency → learning objective → content
-- Tags content with assessment objective (AO) levels
-- Exposes endpoints to upload a syllabus and fetch a subject's strands
+Ideas, bug reports and pull requests are welcome on my open-source projects.
 
-**Built with:** Node.js · Express · Python · pandas · SQLite · Docker
+1. Pick a project and press **Fork**.
+2. Make your change on a new branch.
+3. Open a pull request and say what you changed and how you checked it.
 
-### [SoundDesk](https://github.com/ahmedirshadchanna-arch/SoundDesk)
-
-A Windows desktop recorder for your microphone and the computer's sound, including Zoom meetings.
-
-- Records mic and system audio, separately or together
-- Schedules recordings by office hours
-- Runs from the system tray and saves files to your Documents folder
-
-**Built with:** Electron · JavaScript · HTML · CSS
-
-### Windows apps
-
-- [PageSmith](https://github.com/ahmedirshadchanna-arch/pagesmith-pdf): A free PDF reader and editor for Windows that works offline.
-- [Strata](https://github.com/ahmedirshadchanna-arch/strata): An archive manager with its own open archive format, built in Rust.
-- [Tributary](https://github.com/ahmedirshadchanna-arch/tributary): A download manager that splits files into pieces and resumes where it stopped.
+See the [contributing guide](https://github.com/ahmedirshadchanna-arch/.github/blob/main/CONTRIBUTING.md). Each project's licence file says how you may reuse it.
 
 ## Web tools
 
-Twenty small tools in one repository, [web-tools](https://github.com/ahmedirshadchanna-arch/web-tools). [Try the live demos](https://ahmedirshadchanna-arch.github.io/web-tools/).
+Twenty small tools in [web-tools](https://github.com/ahmedirshadchanna-arch/web-tools). [Try the live demos](https://ahmedirshadchanna-arch.github.io/web-tools/).
 
 - **Accessibility:** [AltText Buddy](https://ahmedirshadchanna-arch.github.io/web-tools/alttext-buddy/) · [ColorSafe](https://ahmedirshadchanna-arch.github.io/web-tools/colorsafe/) · [Dyslexia Reader](https://github.com/ahmedirshadchanna-arch/web-tools/tree/main/dyslexia-reader) · [Live Caption](https://ahmedirshadchanna-arch.github.io/web-tools/live-caption/) · [PlainWords](https://ahmedirshadchanna-arch.github.io/web-tools/plainwords/)
 - **Safety and privacy:** [EmergencyCard](https://ahmedirshadchanna-arch.github.io/web-tools/emergency-card/) · [key-guard](https://github.com/ahmedirshadchanna-arch/web-tools/tree/main/key-guard) · [LinkCheck](https://ahmedirshadchanna-arch.github.io/web-tools/link-check/) · [PassSense](https://ahmedirshadchanna-arch.github.io/web-tools/pass-sense/) · [PhotoClean](https://ahmedirshadchanna-arch.github.io/web-tools/photoclean/)
@@ -46,6 +38,9 @@ Twenty small tools in one repository, [web-tools](https://github.com/ahmedirshad
 - **Everyday life:** [FoodBank Finder](https://ahmedirshadchanna-arch.github.io/web-tools/foodbank-finder/) · [FreshTrack](https://ahmedirshadchanna-arch.github.io/web-tools/fresh-track/) · [Help Board](https://ahmedirshadchanna-arch.github.io/web-tools/help-board/) · [NoteCards](https://ahmedirshadchanna-arch.github.io/web-tools/notecards/) · [PillTime](https://ahmedirshadchanna-arch.github.io/web-tools/pill-time/) · [PowerSaver](https://ahmedirshadchanna-arch.github.io/web-tools/power-saver/) · [PageCarbon](https://ahmedirshadchanna-arch.github.io/web-tools/page-carbon/)
 
 ## More projects
+
+<details>
+<summary><b>Show 20 offline and classroom tools</b></summary>
 
 - [BillReader](https://github.com/ahmedirshadchanna-arch/billreader): A year of bills in one spreadsheet, without retyping them.
 - [DocFinder](https://github.com/ahmedirshadchanna-arch/docfinder): Find the document you remember but cannot name.
@@ -68,6 +63,8 @@ Twenty small tools in one repository, [web-tools](https://github.com/ahmedirshad
 - [SyllabusAudit](https://github.com/ahmedirshadchanna-arch/syllabusaudit): Check a syllabus against your own requirements, with the evidence beside each answer.
 - [VoiceNotes](https://github.com/ahmedirshadchanna-arch/voicenotes): Turn recordings into text without sending your voice to anyone.
 
+</details>
+
 ## Tech I work with
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
@@ -78,3 +75,4 @@ Twenty small tools in one repository, [web-tools](https://github.com/ahmedirshad
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
