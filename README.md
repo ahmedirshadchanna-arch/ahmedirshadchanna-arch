@@ -2,21 +2,21 @@
 
 I build tools for education, Windows desktop apps and small web apps.
 
-**[🌐 Visit my portfolio](https://ahmedirshadchanna-arch.github.io/)** · [Live web tools](https://ahmedirshadchanna-arch.github.io/web-tools/) · [All repositories](https://github.com/ahmedirshadchanna-arch?tab=repositories)
+**[🌐 Visit my portfolio](https://muhammadirshad-dev.github.io/)** · [Live web tools](https://muhammadirshad-dev.github.io/web-tools/) · [All repositories](https://github.com/muhammadirshad-dev?tab=repositories)
 
 ## Windows apps
 
 | App | What it does | Built with | Get it |
 |---|---|---|---|
-| **PageSmith** | Free PDF reader and editor for Windows that works offline. | Python, Qt | [Download](https://github.com/ahmedirshadchanna-arch/pagesmith-pdf/releases/latest) · [Source](https://github.com/ahmedirshadchanna-arch/pagesmith-pdf) |
-| **Strata** | Archive manager with its own open archive format. | Rust, Tauri | [Download](https://github.com/ahmedirshadchanna-arch/strata/releases/latest) · [Source](https://github.com/ahmedirshadchanna-arch/strata) |
-| **Tributary** | Download manager that splits files into pieces and resumes where it stopped. | Rust, Tauri | [Download](https://github.com/ahmedirshadchanna-arch/tributary/releases/latest) · [Source](https://github.com/ahmedirshadchanna-arch/tributary) |
-| **SoundDesk** | Records your microphone and computer sound, on demand or on a schedule. | Electron | [Source](https://github.com/ahmedirshadchanna-arch/SoundDesk) |
+| **PageSmith** | Free PDF reader and editor for Windows that works offline. | Python, Qt | [Download](https://github.com/muhammadirshad-dev/pagesmith-pdf/releases/latest) · [Source](https://github.com/muhammadirshad-dev/pagesmith-pdf) |
+| **Strata** | Archive manager with its own open archive format. | Rust, Tauri | [Download](https://github.com/muhammadirshad-dev/strata/releases/latest) · [Source](https://github.com/muhammadirshad-dev/strata) |
+| **Tributary** | Download manager that splits files into pieces and resumes where it stopped. | Rust, Tauri | [Download](https://github.com/muhammadirshad-dev/tributary/releases/latest) · [Source](https://github.com/muhammadirshad-dev/tributary) |
+| **SoundDesk** | Records your microphone and computer sound, on demand or on a schedule. | Electron | [Source](https://github.com/muhammadirshad-dev/SoundDesk) |
 
 ## Education
 
-- **School Office Portal:** office management for multiple schools. [Try the demo](https://ahmedirshadchanna-arch.github.io/school-office-portal-demo/) with sample data. The source code is private.
-- **[Exam Prep Pro (backend)](https://github.com/ahmedirshadchanna-arch/exam-prep-pro-backend):** imports a syllabus from Excel and serves it through a REST API. *Early stage.*
+- **School Office Portal:** office management for multiple schools. [Try the demo](https://muhammadirshad-dev.github.io/school-office-portal-demo/) with sample data. The source code is private.
+- **[Exam Prep Pro (backend)](https://github.com/muhammadirshad-dev/exam-prep-pro-backend):** imports a syllabus from Excel and serves it through a REST API. *Early stage.*
 
 ## Contribute
 
@@ -26,42 +26,42 @@ Ideas, bug reports and pull requests are welcome on my open-source projects.
 2. Make your change on a new branch.
 3. Open a pull request and say what you changed and how you checked it.
 
-See the [contributing guide](https://github.com/ahmedirshadchanna-arch/.github/blob/main/CONTRIBUTING.md). Each project's licence file says how you may reuse it.
+See the [contributing guide](https://github.com/muhammadirshad-dev/.github/blob/main/CONTRIBUTING.md). Each project's licence file says how you may reuse it.
 
 ## Web tools
 
-Twenty small tools in [web-tools](https://github.com/ahmedirshadchanna-arch/web-tools). [Try the live demos](https://ahmedirshadchanna-arch.github.io/web-tools/).
+Twenty small tools in [web-tools](https://github.com/muhammadirshad-dev/web-tools). [Try the live demos](https://muhammadirshad-dev.github.io/web-tools/).
 
-- **Accessibility:** [AltText Buddy](https://ahmedirshadchanna-arch.github.io/web-tools/alttext-buddy/) · [ColorSafe](https://ahmedirshadchanna-arch.github.io/web-tools/colorsafe/) · [Dyslexia Reader](https://github.com/ahmedirshadchanna-arch/web-tools/tree/main/dyslexia-reader) · [Live Caption](https://ahmedirshadchanna-arch.github.io/web-tools/live-caption/) · [PlainWords](https://ahmedirshadchanna-arch.github.io/web-tools/plainwords/)
-- **Safety and privacy:** [EmergencyCard](https://ahmedirshadchanna-arch.github.io/web-tools/emergency-card/) · [key-guard](https://github.com/ahmedirshadchanna-arch/web-tools/tree/main/key-guard) · [LinkCheck](https://ahmedirshadchanna-arch.github.io/web-tools/link-check/) · [PassSense](https://ahmedirshadchanna-arch.github.io/web-tools/pass-sense/) · [PhotoClean](https://ahmedirshadchanna-arch.github.io/web-tools/photoclean/)
-- **Developer help:** [ErrorExplainer](https://ahmedirshadchanna-arch.github.io/web-tools/error-explainer/) · [First PR](https://ahmedirshadchanna-arch.github.io/web-tools/first-pr/) · [GitRescue](https://ahmedirshadchanna-arch.github.io/web-tools/gitrescue/)
-- **Everyday life:** [FoodBank Finder](https://ahmedirshadchanna-arch.github.io/web-tools/foodbank-finder/) · [FreshTrack](https://ahmedirshadchanna-arch.github.io/web-tools/fresh-track/) · [Help Board](https://ahmedirshadchanna-arch.github.io/web-tools/help-board/) · [NoteCards](https://ahmedirshadchanna-arch.github.io/web-tools/notecards/) · [PillTime](https://ahmedirshadchanna-arch.github.io/web-tools/pill-time/) · [PowerSaver](https://ahmedirshadchanna-arch.github.io/web-tools/power-saver/) · [PageCarbon](https://ahmedirshadchanna-arch.github.io/web-tools/page-carbon/)
+- **Accessibility:** [AltText Buddy](https://muhammadirshad-dev.github.io/web-tools/alttext-buddy/) · [ColorSafe](https://muhammadirshad-dev.github.io/web-tools/colorsafe/) · [Dyslexia Reader](https://github.com/muhammadirshad-dev/web-tools/tree/main/dyslexia-reader) · [Live Caption](https://muhammadirshad-dev.github.io/web-tools/live-caption/) · [PlainWords](https://muhammadirshad-dev.github.io/web-tools/plainwords/)
+- **Safety and privacy:** [EmergencyCard](https://muhammadirshad-dev.github.io/web-tools/emergency-card/) · [key-guard](https://github.com/muhammadirshad-dev/web-tools/tree/main/key-guard) · [LinkCheck](https://muhammadirshad-dev.github.io/web-tools/link-check/) · [PassSense](https://muhammadirshad-dev.github.io/web-tools/pass-sense/) · [PhotoClean](https://muhammadirshad-dev.github.io/web-tools/photoclean/)
+- **Developer help:** [ErrorExplainer](https://muhammadirshad-dev.github.io/web-tools/error-explainer/) · [First PR](https://muhammadirshad-dev.github.io/web-tools/first-pr/) · [GitRescue](https://muhammadirshad-dev.github.io/web-tools/gitrescue/)
+- **Everyday life:** [FoodBank Finder](https://muhammadirshad-dev.github.io/web-tools/foodbank-finder/) · [FreshTrack](https://muhammadirshad-dev.github.io/web-tools/fresh-track/) · [Help Board](https://muhammadirshad-dev.github.io/web-tools/help-board/) · [NoteCards](https://muhammadirshad-dev.github.io/web-tools/notecards/) · [PillTime](https://muhammadirshad-dev.github.io/web-tools/pill-time/) · [PowerSaver](https://muhammadirshad-dev.github.io/web-tools/power-saver/) · [PageCarbon](https://muhammadirshad-dev.github.io/web-tools/page-carbon/)
 
 ## More projects
 
 <details>
 <summary><b>Show 20 offline and classroom tools</b></summary>
 
-- [BillReader](https://github.com/ahmedirshadchanna-arch/billreader): A year of bills in one spreadsheet, without retyping them.
-- [DocFinder](https://github.com/ahmedirshadchanna-arch/docfinder): Find the document you remember but cannot name.
-- [EvidenceBinder](https://github.com/ahmedirshadchanna-arch/evidencebinder): Know which standards still have no evidence, before the reviewers arrive.
-- [FeedbackHelper](https://github.com/ahmedirshadchanna-arch/feedbackhelper): Assignment comments from your rubric and your ratings. You give the marks.
-- [FormFiller](https://github.com/ahmedirshadchanna-arch/formfiller): Stop retyping paper forms.
-- [LectureNotes](https://github.com/ahmedirshadchanna-arch/lecturenotes): Turn a lecture into study notes and flashcards, on your own computer.
-- [LessonReview](https://github.com/ahmedirshadchanna-arch/lessonreview): Check lesson plans against your own checklist, with the evidence beside each item.
-- [MailDraft](https://github.com/ahmedirshadchanna-arch/maildraft): Polite reply drafts from your bullet points. Never sends anything.
-- [MeetingMinutes](https://github.com/ahmedirshadchanna-arch/meetingminutes): Draft minutes where every item points back to what was actually said.
-- [OfflineTranslate](https://github.com/ahmedirshadchanna-arch/offlinetranslate): Translate documents and subtitles without uploading them.
-- [OutcomeMapper](https://github.com/ahmedirshadchanna-arch/outcomemapper): Find the learning outcomes your assessment misses.
-- [PaperCheck](https://github.com/ahmedirshadchanna-arch/papercheck): Check an exam paper's balance before students see it.
-- [PolicyChat](https://github.com/ahmedirshadchanna-arch/policychat): Ask your own policy documents, offline.
-- [QuizMaker](https://github.com/ahmedirshadchanna-arch/quizmaker): Draft quiz questions from a chapter, each with the sentence that supports it.
-- [ReadAloud](https://github.com/ahmedirshadchanna-arch/readaloud): Listen to your documents, without uploading them.
-- [RedactIt](https://github.com/ahmedirshadchanna-arch/redactit): Take personal details out of text before you share it, without uploading it anywhere.
-- [StudyBuddy](https://github.com/ahmedirshadchanna-arch/studybuddy): Understand a textbook passage, one sentence at a time.
-- [SurveyInsight](https://github.com/ahmedirshadchanna-arch/surveyinsight): Turn a pile of student feedback comments into themes, without sending them anywhere.
-- [SyllabusAudit](https://github.com/ahmedirshadchanna-arch/syllabusaudit): Check a syllabus against your own requirements, with the evidence beside each answer.
-- [VoiceNotes](https://github.com/ahmedirshadchanna-arch/voicenotes): Turn recordings into text without sending your voice to anyone.
+- [BillReader](https://github.com/muhammadirshad-dev/billreader): A year of bills in one spreadsheet, without retyping them.
+- [DocFinder](https://github.com/muhammadirshad-dev/docfinder): Find the document you remember but cannot name.
+- [EvidenceBinder](https://github.com/muhammadirshad-dev/evidencebinder): Know which standards still have no evidence, before the reviewers arrive.
+- [FeedbackHelper](https://github.com/muhammadirshad-dev/feedbackhelper): Assignment comments from your rubric and your ratings. You give the marks.
+- [FormFiller](https://github.com/muhammadirshad-dev/formfiller): Stop retyping paper forms.
+- [LectureNotes](https://github.com/muhammadirshad-dev/lecturenotes): Turn a lecture into study notes and flashcards, on your own computer.
+- [LessonReview](https://github.com/muhammadirshad-dev/lessonreview): Check lesson plans against your own checklist, with the evidence beside each item.
+- [MailDraft](https://github.com/muhammadirshad-dev/maildraft): Polite reply drafts from your bullet points. Never sends anything.
+- [MeetingMinutes](https://github.com/muhammadirshad-dev/meetingminutes): Draft minutes where every item points back to what was actually said.
+- [OfflineTranslate](https://github.com/muhammadirshad-dev/offlinetranslate): Translate documents and subtitles without uploading them.
+- [OutcomeMapper](https://github.com/muhammadirshad-dev/outcomemapper): Find the learning outcomes your assessment misses.
+- [PaperCheck](https://github.com/muhammadirshad-dev/papercheck): Check an exam paper's balance before students see it.
+- [PolicyChat](https://github.com/muhammadirshad-dev/policychat): Ask your own policy documents, offline.
+- [QuizMaker](https://github.com/muhammadirshad-dev/quizmaker): Draft quiz questions from a chapter, each with the sentence that supports it.
+- [ReadAloud](https://github.com/muhammadirshad-dev/readaloud): Listen to your documents, without uploading them.
+- [RedactIt](https://github.com/muhammadirshad-dev/redactit): Take personal details out of text before you share it, without uploading it anywhere.
+- [StudyBuddy](https://github.com/muhammadirshad-dev/studybuddy): Understand a textbook passage, one sentence at a time.
+- [SurveyInsight](https://github.com/muhammadirshad-dev/surveyinsight): Turn a pile of student feedback comments into themes, without sending them anywhere.
+- [SyllabusAudit](https://github.com/muhammadirshad-dev/syllabusaudit): Check a syllabus against your own requirements, with the evidence beside each answer.
+- [VoiceNotes](https://github.com/muhammadirshad-dev/voicenotes): Turn recordings into text without sending your voice to anyone.
 
 </details>
 
