@@ -1,4 +1,4 @@
-# Hi, I'm Ahmed Irshad Channa 👋
+# Hi, I'm Muhammad Irshad 👋
 
 I build tools for education, Windows desktop apps and small web apps.
 
